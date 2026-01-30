@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUGEMBA ANGOLA - Serviços Gerais</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Reset e Estilo Base */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif; }
+    body { line-height: 1.6; color: #333; background: #f7f7f7; }
+
+    /* Cabeçalho e Navbar */
+    header {
+      background: #005f73;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    header h1 { font-size: 2.5rem; }
+    header p { font-size: 1.2rem; margin-top: 10px; }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #0a9396;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover { color: #94d2bd; }
+
+    /* Banner */
+    .banner {
+      background: url('https://images.unsplash.com/photo-1593642532973-d31b6557fa68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MjMyMXwwfDF8c2VhcmNofDF8fGJ1aWxkaW5nJTIwY29uc3RydWN0aW9ufGVufDB8fHx8MTY5Njk2NDA2Ng&ixlib=rb-4.0.3&q=80&w=1080') no-repeat center center/cover;
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+      position: relative;
+    }
+    .banner::after {
+      content: "";
+      position: absolute;
+      top:0; left:0; right:0; bottom:0;
+      background: rgba(0,0,0,0.5);
+    }
+    .banner-content {
+      position: relative;
+      z-index: 2;
+    }
+    .banner-content h2 { font-size: 3rem; margin-bottom: 10px; }
+    .banner-content p { font-size: 1.5rem; margin-bottom: 20px; }
+    .banner-content a {
+      padding: 10px 25px;
+      background: #ee9b00;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    .banner-content a:hover { background: #ca6702; }
+
+    /* Seção de Serviços */
+    section { padding: 60px 20px; max-width: 1200px; margin: auto; }
+    .services h2 { text-align: center; margin-bottom: 40px; color: #005f73; }
+    .service-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .service-item {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .service-item:hover { transform: translateY(-5px); box-shadow
+
